@@ -1,0 +1,18 @@
+x = 10;
+y = 20;
+sum = x + y;
+print("Sum is:", sum);
+
+if (sum > 20) {
+    print("Sum is greater than 20");
+} else {
+    print("Sum is small");
+}
+
+count = 3;
+while (count > 0) {
+    print("Countdown:", count);
+    count = count - 1;
+    # sleep(0.1); 
+}
+print("Blastoff!");

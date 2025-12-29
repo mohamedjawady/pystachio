@@ -1,0 +1,29 @@
+# Test Bitwise
+a = 0b1100; # 12
+b = 0b1010; # 10
+print("Bitwise AND:", a & b); # 8
+print("Bitwise OR:", a | b); # 14
+print("Bitwise XOR:", a ^ b); # 6
+print("Left Shift:", 1 << 2); # 4
+
+# Test Bytes and Packing
+data = pack("I", 12345678);
+print("Packed data:", data);
+print("Packed len:", len(data));
+
+unpacked = unpack("I", data);
+val = get(unpacked, 0);
+print("Unpacked value:", val);
+
+# Test File IO
+filename = "test_io.bin";
+f = open(filename, "wb");
+write(f, b"HelloBytes");
+write(f, data);
+close(f);
+
+f2 = open(filename, "rb");
+content = read(f2);
+print("Read Content:", content);
+close(f2);
+print("IO Test Done");
